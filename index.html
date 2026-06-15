@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>中文網本聖經智庫 - 資源下載中心</title>
+  
+  <!-- 導入 Tailwind CSS v3 Play CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- 導入 Lucide 圖標庫 CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <!-- 自訂 Tailwind 設定與暖色調主題 -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            paper: '#faf9f6',
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- 轉場與細節 CSS -->
+  <style>
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fade-in {
+      animation: fadeIn 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+  </style>
+</head>
+<body class="bg-paper text-slate-800 font-sans min-h-screen flex flex-col antialiased selection:bg-amber-100 selection:text-amber-900">
+
+  <!-- 頂部導覽列 (毛玻璃效果) -->
+  <header class="bg-white/80 backdrop-blur-md shadow-sm border-b border-slate-100 sticky top-0 z-50">
+    <div class="max-w-6xl mx-auto px-4 h-16 flex justify-between items-center">
+      
+      <!-- Logo 與標題 -->
+      <div class="flex items-center space-x-2.5">
+        <div class="bg-gradient-to-tr from-blue-600 to-indigo-600 p-2 rounded-xl text-white shadow-md">
+          <i data-lucide="book-marked" class="w-5 h-5"></i>
+        </div>
+        <div>
+          <h1 class="text-sm font-extrabold text-slate-800 tracking-tight flex items-center gap-1">
+            網本聖經智庫
+            <span class="text-[9px] bg-amber-100 text-amber-800 font-bold px-1 py-0.2 rounded">NET</span>
+          </h1>
+          <p class="text-[10px] text-slate-400 font-medium">聖徒與慕道友服事平台</p>
+        </div>
+      </div>
+      
+      <!-- 線上狀態微章 -->
+      <div class="flex items-center space-x-1.5 bg-emerald-50 text-emerald-700 border border-emerald-100 px-2.5 py-1 rounded-full">
+        <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
+        <span class="text-[9px] font-bold">雲端資源同步中</span>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- 主要內容呈現區 -->
+  <main class="flex-1 max-w-6xl w-full mx-auto px-4 py-6 flex flex-col space-y-6">
+    
+    <!-- 溫慢精緻橫幅 -->
+    <section class="bg-gradient-to-br from-slate-900 via-indigo-950 to-slate-900 rounded-2xl p-6 text-white shadow-lg relative overflow-hidden border border-slate-800 animate-fade-in">
+      <div class="relative z-10 space-y-3">
+        <div class="inline-flex items-center space-x-1.5 bg-white/10 backdrop-blur-md text-amber-300 text-[9px] font-bold px-2.5 py-0.5 rounded-full border border-white/10 tracking-wider">
+          <i data-lucide="heart" class="w-2.5 h-2.5 fill-current text-amber-400"></i>
+          <span>真理使人自由</span>
+        </div>
+        <h2 class="text-lg font-bold tracking-tight">聆聽話語，追求真理</h2>
+        <p class="text-slate-300 text-[11px] leading-relaxed">
+          此空間開放《中文網本聖經》新約與舊約數位文獻，與透過 NotebookLM AI 創意工作坊生成的精華導讀簡報。點擊下方各欄位即可直接預覽與下載。
+        </p>
+      </div>
+      <div class="absolute right-[-10%] bottom-[-30%] opacity-[0.03] pointer-events-none transform rotate-12">
+        <i data-lucide="book-open" class="w-64 h-64"></i>
+      </div>
+    </section>
+
+    <!-- 三個官方資源下載欄位 -->
+    <section class="grid gap-6 md:grid-cols-3 animate-fade-in" style="animation-delay: 0.1s;">
+      
+      <!-- 欄位 1: 中文網版聖經電子檔下載 -->
+      <div class="bg-white border border-slate-200/80 rounded-2xl p-5 flex flex-col justify-between hover:shadow-md transition-all duration-300">
+        <div class="space-y-3">
+          <div class="flex items-center justify-between">
+            <span class="text-[9px] font-extrabold px-2.5 py-1 rounded-md bg-blue-50 text-blue-700 border border-blue-100 tracking-wide">
+              聖經正文 PDF
+            </span>
+          </div>
+
+          <div class="flex items-start space-x-3.5">
+            <div class="p-2.5 rounded-xl bg-blue-500/5 text-blue-600">
+              <i data-lucide="file-text" class="w-6 h-6"></i>
+            </div>
+            <div class="space-y-1">
+              <h3 class="font-extrabold text-slate-800 text-sm tracking-tight leading-snug">
+                中文網版聖經電子檔下載
+              </h3>
+              <p class="text-slate-500 text-[11px] leading-relaxed font-medium">
+                收錄創世記至啟示錄，完整保存譯者註釋。文字字體與排版經特別優化，非常適合在平板與智慧型手機上精讀。
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="pt-4 mt-5 border-t border-slate-100">
+          <a 
+            href="https://bible.org/node/20252" 
+            target="_blank"
+            class="w-full px-4 py-2.5 bg-blue-600 hover:bg-blue-700 text-white rounded-xl text-[11px] font-bold flex items-center justify-center space-x-1.5 shadow-md shadow-blue-500/10 transition-all hover:scale-[1.02] active:scale-[0.98]"
+          >
+            <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+            <span>開啟聖經電子檔下載</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- 欄位 2: 新約聖經各卷書簡報PPT -->
+      <div class="bg-white border border-slate-200/80 rounded-2xl p-5 flex flex-col justify-between hover:shadow-md transition-all duration-300">
+        <div class="space-y-3">
+          <div class="flex items-center justify-between">
+            <span class="text-[9px] font-extrabold px-2.5 py-1 rounded-md bg-amber-50 text-amber-700 border border-amber-100 tracking-wide">
+              NotebookLM 研讀
+            </span>
+          </div>
+
+          <div class="flex items-start space-x-3.5">
+            <div class="p-2.5 rounded-xl bg-amber-500/5 text-amber-600">
+              <i data-lucide="presentation" class="w-6 h-6"></i>
+            </div>
+            <div class="space-y-1">
+              <h3 class="font-extrabold text-slate-800 text-sm tracking-tight leading-snug">
+                新約聖經各卷書簡報PPT電子檔
+              </h3>
+              <p class="text-slate-500 text-[11px] leading-relaxed font-medium">
+                透過 AI 工作坊深度提煉新約各書卷結構。包含主題分支圖、生命讀經圖表與重點大綱摘要，非常適合小組查經。
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="pt-4 mt-5 border-t border-slate-100">
+          <a 
+            href="https://drive.google.com/drive/folders/14JKBZfECK6HfcJMKVkywGaVC3sEwGrZ2?usp=sharing" 
+            target="_blank"
+            class="w-full px-4 py-2.5 bg-amber-600 hover:bg-amber-700 text-white rounded-xl text-[11px] font-bold flex items-center justify-center space-x-1.5 shadow-md shadow-amber-500/10 transition-all hover:scale-[1.02] active:scale-[0.98]"
+          >
+            <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+            <span>開啟新約簡報下載</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- 欄位 3: 舊約聖經各卷書簡報PPT -->
+      <div class="bg-white border border-slate-200/80 rounded-2xl p-5 flex flex-col justify-between hover:shadow-md transition-all duration-300">
+        <div class="space-y-3">
+          <div class="flex items-center justify-between">
+            <span class="text-[9px] font-extrabold px-2.5 py-1 rounded-md bg-rose-50 text-rose-700 border border-rose-100 tracking-wide">
+              NotebookLM 研讀
+            </span>
+          </div>
+
+          <div class="flex items-start space-x-3.5">
+            <div class="p-2.5 rounded-xl bg-rose-500/5 text-rose-600">
+              <i data-lucide="presentation" class="w-6 h-6"></i>
+            </div>
+            <div class="space-y-1">
+              <h3 class="font-extrabold text-slate-800 text-sm tracking-tight leading-snug">
+                舊約聖經各卷書簡報PPT電子檔
+              </h3>
+              <p class="text-slate-500 text-[11px] leading-relaxed font-medium">
+                視覺化拆解複雜的歷史背景、先知預言及摩西律法。將龐大的舊約篇章化繁為簡，轉化為邏輯清晰的教學投影片。
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="pt-4 mt-5 border-t border-slate-100">
+          <a 
+            href="https://drive.google.com/drive/folders/1WmENzRAtrCMVhMr6V7lxsyvOnhBOyRMy?usp=sharing" 
+            target="_blank"
+            class="w-full px-4 py-2.5 bg-rose-600 hover:bg-rose-700 text-white rounded-xl text-[11px] font-bold flex items-center justify-center space-x-1.5 shadow-md shadow-rose-500/10 transition-all hover:scale-[1.02] active:scale-[0.98]"
+          >
+            <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+            <span>開啟舊約簡報下載</span>
+          </a>
+        </div>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- 底部版權宣告 -->
+  <footer class="bg-white/40 border-t border-slate-200/50 py-4 text-center mt-auto">
+    <p class="text-[10px] text-slate-400 font-medium">
+      中文網本聖經智庫服事平台 • 所有資源儲存於 Google 雲端硬碟安全資料夾
+    </p>
+  </footer>
+
+  <!-- 初始化 Lucide 圖標 -->
+  <script>
+    window.onload = () => {
+      lucide.createIcons();
+    };
+  </script>
+</body>
+</html>
